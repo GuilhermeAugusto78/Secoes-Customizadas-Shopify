@@ -1,3 +1,4 @@
+<img src="assets/preview.png" alt="foto do começo da pagina" />
 # Seções Customizadas para Shopify
 
 Quatro seções customizadas e funcionais para Shopify, construídas em uma loja de demonstração de e-commerce (beleza/skincare) para portfólio. O foco do projeto é customização de tema e melhoria de conversão: ajudar o cliente a montar o pedido, ver o produto em uso e comprar sem fricção, principalmente no celular.
